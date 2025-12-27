@@ -1,0 +1,9 @@
+
+{
+  "name": "College Connect",
+  "description": "A premium professional network bridging the gap between students, alumni, and professionals with roadmaps and opportunities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
